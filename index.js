@@ -19,7 +19,7 @@ bot.start((ctx) => {
     }
     
     // Foydalanuvchiga
-    ctx.reply("Salom! Menga o'z fikringiz, maqsadingiz yoki rasmingizni yuborishingiz mumkin. Barchasi butunlay anonim qoladi!");
+    ctx.reply("Salom!  maqsadingiz yozib yuboring qabul qilamiz rasim va text !");
 });
 
 // Admin reply qilganda (Javob yozganda)
